@@ -21,5 +21,7 @@ Para mantener el orden y evitar conflictos entre compañeros, todo integrante de
 
 ## 👥 Equipo de Trabajo
 
-* **Nelson Pena:** Organización y Roles del Equipo
-* **Carlos rodriguez:** Gestión del Tiempo y Herramientas Colaborativas
+* **Integrante 1:** Carlos Rodríguez - Organización
+=======
+* **Integrante 1:** Nelson Peña - Coordinación y Roles
+>>>>>>> main
